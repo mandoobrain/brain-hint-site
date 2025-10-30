@@ -1,0 +1,40 @@
+body {
+  background: #2e3d29;
+  color: white;
+  font-family: 'Noto Sans KR', sans-serif;
+  text-align: center;
+  padding: 40px;
+}
+
+.board {
+  background: #3b4e33;
+  border: 15px solid #a67845;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+  max-width: 420px;
+  margin: auto;
+}
+
+h1, h2 {
+  margin-bottom: 15px;
+}
+
+#hint {
+  font-size: 1.5em;
+  margin: 20px 0;
+}
+
+.links a {
+  color: #ffdd57;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.links a:hover {
+  text-decoration: underline;
+}
+
+.ad {
+  margin: 20px 0;
+}
